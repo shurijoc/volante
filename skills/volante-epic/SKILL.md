@@ -145,7 +145,7 @@ python3 "$VOLANTE_REPO/skills/volante-epic/scripts/epic_tool.py" --repo-root "$V
 ## 非スコープ (触らない)
 
 - `優先度` 列の変更 (konuma 専有、`skills/volante/SKILL.md` 芯 7)
-- 対象 repo 側 (`.claude/goals/*.md` 等 tracer 資産) への同時反映
+- 対象 repo 側 (`.claude/goals/*.md` 等) への同時反映
 - slug のリネーム (実質 remove + add。必要なら個別に相談)
 - goals.md の手書き旧形式行 (session セルが slug 形式でない行) の編集・削除
 - `--create-issue` で作成する epic issue の body は最低限 (Goal + Acceptance Criteria) のみ。

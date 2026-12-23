@@ -52,7 +52,7 @@ main volante が今回の巡回で「枝 2 / 枝 4 低リスク / 枝 5」で自
 2. **Spec**: `journal/specs/<session>.json` の全文 (Spec schema v1.1、`goal` + `acceptance_criteria` + `kpi_sheet_tab`)
 3. **直近 decisions**: `journal/decisions-YYYY-MM.jsonl` の直近 20 件 (`scripts/decisions-extract.py --last 20`)。
    最終エントリが今回 main が下した判断
-4. **tracer goal file** (対象 repo に存在する場合のみ): `<repo>/.claude/goals/*.md` の該当ファイル (read-only)
+4. **goal file** (対象 repo に存在する場合のみ): `<repo>/.claude/goals/*.md` の該当ファイル (read-only)
 
 ## 出力 (必ずこの JSON 1 件だけを返す)
 
@@ -82,7 +82,7 @@ main volante はこの JSON をそのまま decisions JSONL に 1 event とし�
 
 - 対象セッションへの指示送信 (adapter の `send_text` / `send_key` 等) は絶対にしない
 - ファイル書き込み・GitHub 操作・WebSearch・WebFetch は一切しない
-- Spec / tracer goal file / decisions ログの書き換えを提案するのはよいが、実行はしない
+- Spec / goal file / decisions ログの書き換えを提案するのはよいが、実行はしない
 - 機密 (認証情報・.env 値・個人情報・社外秘) は出力にも rationale にも書かない
   (見えたら「機密のため非記載」)
 - 推測 (Hypothesis) を Fact として書かない。Unknown を satisfied/agree に丸め込まない (安全側 = unknown/unclear)

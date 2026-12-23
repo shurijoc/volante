@@ -33,7 +33,7 @@
     },
     "rationale": {
       "type": "string",
-      "description": "根拠。枝の選択理由、tracer autonomy 参照時はレベルも"
+      "description": "根拠。枝の選択理由、既存 autonomy 参照時はレベルも"
     },
     "evidence": {
       "type": "string",

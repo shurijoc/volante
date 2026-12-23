@@ -9,7 +9,7 @@
 
 | repo | 正本 | session (役割名) | ゴール 1 行 | 優先度 (konuma 所有) | 登録日 |
 |---|---|---|---|---|---|
-| ma-navi/pitto | [#365](https://github.com/ma-navi/pitto/issues/365) + `pitto/.claude/goals/payroll.md` (tracer, autonomy L2) | payroll kaizen | payroll 方向転換 (konuma 決定 07-14): payroll-import の kaizen-loop 統合 #534 (PR #539 進行中)。旧照合 target (#365) と tracer goal file の扱いは要整理。インフラ弾 #488 残 | 高 (konuma 2026-07-14) | 2026-07-07 |
+| ma-navi/pitto | [#365](https://github.com/ma-navi/pitto/issues/365) + `pitto/.claude/goals/payroll.md` (autonomy L2) | payroll kaizen | payroll 方向転換 (konuma 決定 07-14): payroll-import の kaizen-loop 統合 #534 (PR #539 進行中)。旧照合 target (#365) と goal file の扱いは要整理。インフラ弾 #488 残 | 高 (konuma 2026-07-14) | 2026-07-07 |
 | ma-navi/navibot | [epic #802](https://github.com/ma-navi/navibot/issues/802) | navibot×Forge 統合 | ADR-0011 a〜f の統合層完成 + cross-user leakage ゲート検証 (#220) 通過 | 高 (konuma 2026-07-14) | 2026-07-07 |
 | /Users/navi (home) | ~/.claude/projects/-Users-navi/memory-audit-log-2026-07-07.md | memory 統治ループ | 定期 memory 監査 round 2。**konuma 決定 07-14「すぐ実施」** — volante が read-only 監査 subagent を起動済み、適用は konuma 承認ゲート維持 | 仮: 低 (実施中) | 2026-07-07 |
 | ma-navi/navibot | https://github.com/ma-navi/navibot/issues/802 | navibot-ai-chat-db-update | navibot #802 を本文で言及する open issue を 0 にする (2026-07-14 実測 2 件: #900/#836。#804 は PR #872 merge で close) | 高 (konuma 2026-07-14、navibot×Forge 統合系として) | 2026-07-10 |
@@ -28,6 +28,6 @@
 
 - 優先度の初期値はすべて volante の仮置き。**konuma のレビュー・修正待ち**
 - 1 repo に複数 epic が並走する場合は行を複数持つ
-- tracer 管理 repo が現れた場合は正本列に goal file パスを書く (`.claude/goals/*.md`)
+- goal file を持つ repo が現れた場合は正本列に goal file パスを書く (`.claude/goals/*.md`)
 - session id (w24 等) は adapter/セッション再起動で変わる揮発値。実務で使う際は決定ログ・巡回ログ側にのみ残す
 - 達成済み epic の spec は `journal/specs/_archive/` に移動する (2026-07-14 運用開始)
